@@ -2,6 +2,7 @@
 
 # fly_bird
 
+[![CI](https://github.com/Shikaree68/fly_bird/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/fly_bird/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Учебная 2D-игра в стиле Flappy Bird для Windows: птица летит между трубами,
