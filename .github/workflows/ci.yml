@@ -36,7 +36,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fly_bird-windows-x64
-          path: x64/Release/GameTemplate.exe
+          path: "x64/Release/Flappy Bird Sychev.exe"
           if-no-files-found: error
 
       - name: Upload x86 build
@@ -44,5 +44,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fly_bird-windows-x86
-          path: Win32/Release/GameTemplate.exe
+          path: "Release/Flappy Bird Sychev.exe"
           if-no-files-found: error
